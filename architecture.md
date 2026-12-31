@@ -19,9 +19,9 @@ services have been implemented.
 Android is the primary development platform. iOS development is deferred
 until Android is complete and validated.
 
-The Android app uses API 26 as its minimum SDK and API 37 for compile and
-target SDK. Dependency and plugin versions are managed in the Gradle version
-catalog at `android/gradle/libs.versions.toml`.
+The Android app uses API 26 as its minimum SDK, API 37.2 for compile SDK and
+API 37 for target SDK. Dependency and plugin versions are managed in the
+Gradle version catalog at `android/gradle/libs.versions.toml`.
 
 ## Core principles
 
