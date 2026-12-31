@@ -32,7 +32,9 @@ actions inspire others, cross borders and connect people.
 ## Development
 
 Open the `android/` directory in Android Studio, or use the Gradle wrapper
-from that directory. Android Studio and Android SDK Platform 36 are required.
+from that directory. Install Android SDK Platform 37 and use JDK 17 or another
+JDK supported by Gradle 9.8.1. The wrapper supplies Gradle; AGP provides
+built-in Kotlin support.
 
 From `android/`, build and run the debug app with:
 
