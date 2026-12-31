@@ -26,16 +26,37 @@ actions inspire others, cross borders and connect people.
 
 | Platform | Technology | Status |
 | -------- | ---------- | ------ |
-| Android | Kotlin, Jetpack Compose, Gradle Kotlin DSL | Primary |
+| Android | Kotlin, Jetpack Compose, Gradle Kotlin DSL | Initial project implemented |
 | iOS | Swift, SwiftUI | Planned |
 
 ## Development
 
-Android development requires Android Studio and the Android SDK.
-Future iOS development will require Xcode on macOS.
+Open the `android/` directory in Android Studio, or use the Gradle wrapper
+from that directory. Android Studio and Android SDK Platform 36 are required.
 
-The project is currently in its initial development stage.
-No application functionality has been implemented yet.
+From `android/`, build and run the debug app with:
+
+```shell
+./gradlew assembleDebug
+./gradlew installDebug
+```
+
+Run local unit tests and Android lint checks with:
+
+```shell
+./gradlew testDebugUnitTest
+./gradlew lintDebug
+```
+
+Run the Compose UI test on a connected device or emulator with:
+
+```shell
+./gradlew connectedDebugAndroidTest
+```
+
+The Android app currently displays a centered placeholder with the app name
+and supports the system light and dark themes. Future iOS development will
+require Xcode on macOS.
 
 ## Documentation
 

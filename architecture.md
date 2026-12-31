@@ -5,7 +5,11 @@ Review it for every pull request and update it whenever relevant.
 
 ## Current implementation
 
-No application functionality has been implemented yet.
+The native Android project lives in `android/` and contains one application
+module. Its single Compose activity displays the centered app name using a
+Material 3 theme that follows the system light or dark setting. A Compose UI
+test verifies that the app name is displayed. No product features or backend
+services have been implemented.
 
 ## Technology stack
 
@@ -14,6 +18,10 @@ No application functionality has been implemented yet.
 
 Android is the primary development platform. iOS development is deferred
 until Android is complete and validated.
+
+The Android app uses API 26 as its minimum SDK and API 36 for compile and
+target SDK. Dependency and plugin versions are managed in the Gradle version
+catalog at `android/gradle/libs.versions.toml`.
 
 ## Core principles
 
